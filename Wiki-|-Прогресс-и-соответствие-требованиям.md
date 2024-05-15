@@ -71,7 +71,8 @@
     
     i) Ручное тестирование основных функциональных последовательностей
     ii) Приемосдаточное тестирование с заказчиком
-    ![photo_2024-05-16_00-22-35](https://github.com/MinistrUtoky/CoffeeShop/assets/57268720/f30c0eec-a3cf-436e-bb2b-3d58647eb33d)
+
+![photo_2024-05-16_00-22-35](https://github.com/MinistrUtoky/CoffeeShop/assets/57268720/f30c0eec-a3cf-436e-bb2b-3d58647eb33d)
 
 
   Дополнительные материалы, необходимые для реализации проекта:
